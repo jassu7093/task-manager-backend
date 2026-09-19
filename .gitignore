@@ -32,6 +32,12 @@ build/
 ### VS Code ###
 .vscode/
 
+### Spring Boot / Secrets ###
+application-local.properties
+application-local.yml
+application-prod.properties
+application-prod.yml
+
 ### Environment / Secrets ###
 .env
 .env.*
