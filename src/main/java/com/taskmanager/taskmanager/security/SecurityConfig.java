@@ -61,7 +61,8 @@ public class SecurityConfig {
                 "http://127.0.0.1:5173",
                 "http://localhost:5500",
                 "http://127.0.0.1:5500",
-                "https://task-manager-fontend-lake.vercel.app"
+                "https://task-manager-fontend-lake.vercel.app",
+                "https://task-manager-fontend-git-main-jaswanthpoondru-9417.vercel.app/"
         ));
 
         configuration.setAllowedMethods(List.of(
